@@ -1,0 +1,18 @@
+{
+  "internships": [
+    {
+      "id": 1,
+      "title": "Frontend-стажировка",
+      "description": "Изучение React, Cypress",
+      "city": "Москва",
+      "deadline": "2026-12-31"
+    },
+    {
+      "id": 2,
+      "title": "Backend-стажировка",
+      "description": "Python, Django",
+      "city": "Санкт-Петербург",
+      "deadline": "2026-10-01"
+    }
+  ]
+}
